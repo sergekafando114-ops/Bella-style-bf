@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>BELLA STYLE BF – Boutique mode femme Ouagadougou, Burkina Faso</title>
+<meta name="description" content="Boutique en ligne Burkina Faso : vêtements femme, chaussures, sacs, parfums et accessoires. Livraison à Ouagadougou et dans tout le Burkina Faso.">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bk:#000;--wh:#fff;--rose:#F4DAD5;--gold:#B8922F;--bg:#fff;--tx:#000;--card:#FBF3F1;--mut:#6b6260;--ln:#eadcd8;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#000;--tx:#fff;--card:#1a1514;--mut:#b9aeab;--ln:#332b29}}
+*{box-sizing:border-box}html{height:100%}body{margin:0;font:15px/1.5 Jost,system-ui,sans-serif;background:var(--bg);color:var(--tx);padding-bottom:70px}
+h1,h2,h3,.serif{font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;margin:0}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bk);color:#fff;display:flex;align-items:center;gap:10px;padding:10px 14px}
+.logo{font:700 20px 'Cormorant Garamond',Georgia,serif;letter-spacing:.12em;color:#fff;text-decoration:none;display:flex;align-items:center;gap:8px}
+.logo svg{width:26px;height:26px}.logo b{color:var(--gold)}
+header input{flex:1;min-width:0;border:1px solid #444;background:#111;color:#fff;border-radius:20px;padding:8px 14px;font:inherit}
+main{max-width:980px;margin:0 auto;padding:14px}
+.hero{background:linear-gradient(160deg,var(--rose),#fff 70%);color:#000;border-radius:18px;padding:34px 20px;text-align:center;position:relative;overflow:hidden}
+.hero .mono{font:700 120px/1 'Cormorant Garamond',serif;color:var(--gold);opacity:.18;position:absolute;right:-8px;top:-18px}
+.hero h1{font-size:34px;line-height:1.1;letter-spacing:.03em}.hero p{max-width:460px;margin:12px auto}
+.btn{display:inline-block;border:0;border-radius:26px;padding:12px 20px;font:600 14px Jost,sans-serif;cursor:pointer;text-decoration:none;margin:4px;background:var(--bk);color:#fff}
+.btn.g{background:var(--gold)}.btn.w{background:#1f9d55}.btn.o{background:transparent;color:var(--tx);border:1px solid var(--tx)}.btn.s{padding:6px 12px;font-size:12px}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}@media(min-width:700px){.grid{grid-template-columns:repeat(4,1fr)}}
+.cats{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin:18px 0}@media(min-width:700px){.cats{grid-template-columns:repeat(5,1fr)}}
+.cat{background:var(--card);border:1px solid var(--ln);border-radius:14px;padding:18px 6px;text-align:center;cursor:pointer;font:600 15px 'Cormorant Garamond',serif;letter-spacing:.06em}.cat i{display:block;font-style:normal;font-size:30px}
+.card{background:var(--card);border-radius:12px;overflow:hidden;cursor:pointer;position:relative}
+.im{aspect-ratio:4/5;display:flex;align-items:center;justify-content:center;font-size:64px;background-size:cover;background-position:center}
+.card .in{padding:10px}.card h3{font:600 17px 'Cormorant Garamond',serif}
+.pr{font-weight:600}.old{text-decoration:line-through;color:var(--mut);font-weight:400;margin-right:6px}
+.tag{position:absolute;top:8px;left:8px;background:var(--gold);color:#fff;font-size:12px;font-weight:600;border-radius:12px;padding:2px 8px}
+.fav{position:absolute;top:6px;right:8px;background:#fff;border-radius:50%;width:32px;height:32px;display:grid;place-items:center;border:0;font-size:16px;cursor:pointer}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.chip{border:1px solid var(--ln);border-radius:20px;padding:6px 12px;cursor:pointer;background:transparent;color:var(--tx);font:inherit}.chip.on{background:var(--bk);color:#fff;border-color:var(--bk)}
+.det{display:grid;gap:16px}@media(min-width:700px){.det{grid-template-columns:1fr 1fr}}
+.thumbs{display:flex;gap:6px;margin-top:6px}.thumbs div{width:52px;height:52px;border-radius:8px;display:grid;place-items:center;background:var(--card);cursor:pointer;border:2px solid transparent;font-size:22px}
+.note{background:var(--rose);color:#000;border-radius:10px;padding:8px 12px;font-size:13px;margin:12px 0}
+input,select,textarea{font:inherit;color:var(--tx);background:var(--bg);border:1px solid var(--ln);border-radius:10px;padding:10px;width:100%;margin:4px 0}
+label{font-size:13px;color:var(--mut)}
+table{width:100%;border-collapse:collapse;font-size:13px}td,th{padding:8px 6px;border-bottom:1px solid var(--ln);text-align:left}
+.tbl{overflow-x:auto}
+nav.bot{position:fixed;bottom:0;left:0;right:0;background:var(--bk);display:flex;justify-content:space-around;padding:8px 0 calc(8px + env(safe-area-inset-bottom,0px));z-index:6}
+nav.bot a{color:#fff;text-decoration:none;font-size:11px;text-align:center;flex:1;position:relative}nav.bot a span{display:block;font-size:20px}
+nav.bot a.on{color:var(--gold)}.bd{position:absolute;top:-4px;left:56%;background:var(--gold);color:#fff;border-radius:9px;font-size:10px;padding:0 5px}
+.wa{position:fixed;right:14px;bottom:calc(78px + env(safe-area-inset-bottom,0px));background:#1f9d55;color:#fff;width:52px;height:52px;border-radius:50%;display:grid;place-items:center;font-size:26px;text-decoration:none;z-index:6;box-shadow:0 3px 10px #0004}
+.big{background:var(--gold);color:#fff;font-size:17px;padding:14px 22px}
+.st{display:inline-block;border-radius:12px;padding:2px 10px;font-size:12px;background:var(--card)}
+footer{text-align:center;color:var(--mut);font-size:12px;padding:20px}
+.cd{font:700 26px 'Cormorant Garamond',serif;color:var(--gold)}
+.kpi{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}.kpi div{background:var(--card);border-radius:12px;padding:14px}.kpi b{font:700 26px 'Cormorant Garamond',serif;display:block}
+:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+</style></head><body>
+<header><a class="logo" href="#home"><svg viewBox="0 0 32 32" fill="none" stroke="#B8922F" stroke-width="1.6"><path d="M11 4h10l-2 6 5 18H8l5-18z"/><path d="M13 10h6"/></svg><span>BELLA STYLE <b>BF</b></span></a><input id="q" placeholder="🔍 Que recherchez-vous ?" aria-label="Recherche"></header>
+<main id="app"></main>
+<footer>© BELLA STYLE BF · Ouagadougou, Burkina Faso</footer>
+<a class="wa" id="wafl" target="_blank" rel="noopener" aria-label="WhatsApp">💬</a>
+<nav class="bot" id="nav"></nav>
+<script>
+const CATS=[["vet","Vêtements","👗"],["cha","Chaussures","👠"],["sac","Sacs","👜"],["par","Parfums","🌸"],["acc","Accessoires","💎"]];
+const COL=["#1a1a1a","#F4DAD5","#D9B8B0","#e9d9bf","#c9a24b","#efe3e0"];
+const raw=[["Robe élégante noire","vet",15000,0,"👗"],["Robe chic rose","vet",18000,0,"👗"],["Ensemble féminin tendance","vet",20000,16000,"🧥"],["Chemisier élégant","vet",12000,0,"👚"],["Jupe moderne","vet",10000,0,"👗"],
+["Escarpins élégants","cha",20000,0,"👠"],["Sandales féminines","cha",12000,0,"👡"],["Sneakers tendance","cha",25000,18000,"👟"],["Talons hauts noirs","cha",22000,0,"👠"],["Mocassins féminins","cha",18000,0,"👞"],
+["Sac à main noir","sac",18000,0,"👜"],["Sac à main beige","sac",20000,0,"👜"],["Sac élégant rose","sac",17000,0,"👜"],["Sac à dos féminin","sac",15000,0,"🎒"],["Petit sac de soirée","sac",12000,0,"👛"],
+["Parfum Élégance","par",15000,0,"🌸"],["Parfum Rose d’Or","par",18000,0,"🌹"],["Parfum Bella","par",20000,0,"🌸"],["Parfum Intense","par",22000,17000,"🧴"],["Parfum Prestige","par",25000,0,"✨"]];
+const DEF={products:raw.map((r,i)=>({id:i+1,name:r[0],cat:r[1],price:r[2],promo:r[3],emoji:r[4],color:COL[i%6],stock:3+(i*7)%20,ref:"BS-"+String(i+1).padStart(3,"0"),desc:r[0]+" : une pièce élégante et tendance sélectionnée par BELLA STYLE BF pour révéler votre style au quotidien.",sizes:r[1]=="par"||r[1]=="sac"?"Unique":"S / M / L / XL",colors:"Noir / Rouge / Blanc",photos:[]})),
+cats:CATS.map(c=>({id:c[0],name:c[1],icon:c[2]})),orders:[],favs:[],cart:[],
+set:{wa:"",phone:"",email:"",ship:2000,shipOther:5000,promoEnd:"",pwd:"bella2026"}};
+let S;try{S=JSON.parse(localStorage.getItem("bsbf"))||DEF}catch(e){S=DEF}
+const save=()=>{try{localStorage.setItem("bsbf",JSON.stringify(S))}catch(e){alert("Stockage plein : réduisez la taille des photos.")}};
+let ADM=false,TAB="Tableau de bord",FILT="all",Q="";
+const $=s=>document.querySelector(s),f=n=>n.toLocaleString("fr-FR").replace(/\u202f/g," ")+" FCFA",P=id=>S.products.find(p=>p.id==id),now=p=>p.promo||p.price;
+const cn=id=>(S.cats.find(c=>c.id==id)||{}).name||id;
+const wa=t=>"https://wa.me/"+(S.set.wa||"").replace(/\D/g,"")+"?text="+encodeURIComponent(t);
+const img=(p,i=0)=>p.photos&&p.photos[i]?`<div class="im" style="background-image:url(${p.photos[i]})"></div>`:`<div class="im" style="background:${p.color}"><span>${p.emoji}</span></div>`;
+const badge=p=>p.promo?`<span class="tag">-${Math.round(100-p.promo*100/p.price)} %</span>`:"";
+const price=p=>(p.promo?`<span class="old">${f(p.price)}</span>`:"")+`<span class="pr">${f(now(p))}</span>`;
+const card=p=>`<div class="card" onclick="go('produit-${p.id}')">${badge(p)}<button class="fav" aria-label="Favori" onclick="event.stopPropagation();fav(${p.id})">${S.favs.includes(p.id)?"❤️":"🤍"}</button>${img(p)}<div class="in"><h3>${p.name}</h3><div>${price(p)}</div></div></div>`;
+const go=h=>{location.hash=h};
+function fav(id){S.favs=S.favs.includes(id)?S.favs.filter(x=>x!=id):[...S.favs,id];save();route()}
+function add(id,buy){const sz=($("#sz")||{}).value||"",co=($("#co")||{}).value||"",q=+($("#qt")||{value:1}).value||1;const k=S.cart.find(c=>c.id==id&&c.sz==sz&&c.co==co);k?k.q+=q:S.cart.push({id,q,sz,co});save();buy?go("panier"):route();if(!buy)toast("Ajouté au panier")}
+function toast(t){const d=document.createElement("div");d.textContent=t;d.style.cssText="position:fixed;top:70px;left:50%;transform:translateX(-50%);background:#000;color:#fff;padding:8px 16px;border-radius:20px;z-index:9";document.body.append(d);setTimeout(()=>d.remove(),1400)}
+const sub=()=>S.cart.reduce((s,c)=>s+now(P(c.id))*c.q,0);
+const shipFee=city=>/ouaga/i.test(city||"Ouagadougou")?+S.set.ship:+S.set.shipOther;
+function waProd(id){const p=P(id),q=+($("#qt")||{value:1}).value||1;return wa(`Bonjour BELLA STYLE BF, je souhaite passer une commande.\n\nProduit : ${p.name} (${p.ref})\nQuantité : ${q}\nPrix : ${f(now(p))}\n\nTotal : ${f(now(p)*q)}\n\nNom :\nTéléphone :\nVille :\nQuartier :\nAdresse de livraison :`)}
+function share(id){const p=P(id),u=location.href.split("#")[0]+"#produit-"+id;if(navigator.share)navigator.share({title:p.name,url:u});else{navigator.clipboard&&navigator.clipboard.writeText(u);toast("Lien copié")}}
+function sNet(){return `<div class="row" style="margin-top:10px"><a class="btn s w" href="${wa("Découvrez BELLA STYLE BF : "+location.href)}" target="_blank">WhatsApp</a><a class="btn s" href="https://facebook.com" target="_blank">Facebook</a><a class="btn s" href="https://instagram.com" target="_blank">Instagram</a><a class="btn s" href="https://tiktok.com" target="_blank">TikTok</a></div>`}
+const V={
+home(){const nw=S.products.slice(-4),pr=S.products.filter(p=>p.promo);return `<section class="hero"><div class="mono">B</div><h1>BIENVENUE CHEZ<br>BELLA STYLE BF</h1><p class="serif" style="font-size:22px">Ton style. Ton élégance. Ton choix.</p><p>Découvrez notre sélection de vêtements, chaussures, sacs, parfums et accessoires pour révéler votre style au quotidien.</p><a class="btn big" href="#boutique">SHOPPER MAINTENANT</a><a class="btn o" href="#nouveautes">VOIR LES NOUVEAUTÉS</a></section>
+<div class="cats">${S.cats.map(c=>`<div class="cat" onclick="FILT='${c.id}';go('boutique')"><i>${c.icon}</i>${c.name.toUpperCase()}</div>`).join("")}</div>
+<h2>🔥 Promotions</h2><div class="grid" style="margin:10px 0 20px">${pr.map(card).join("")}</div><h2>Nouveautés</h2><div class="grid" style="margin-top:10px">${nw.map(card).join("")}</div>
+<div class="note">Les photos et produits affichés sont des exemples de démonstration : le propriétaire peut les remplacer par ses vrais produits depuis l’espace administrateur.</div>`},
+boutique(){const l=S.products.filter(p=>(FILT=="all"||p.cat==FILT)&&(!Q||(p.name+cn(p.cat)+p.ref).toLowerCase().includes(Q.toLowerCase())));return `<h2>Boutique</h2><div class="row" style="margin:10px 0"><button class="chip ${FILT=="all"?"on":""}" onclick="FILT='all';route()">Tout</button>${S.cats.map(c=>`<button class="chip ${FILT==c.id?"on":""}" onclick="FILT='${c.id}';route()">${c.icon} ${c.name}</button>`).join("")}</div><div class="grid">${l.map(card).join("")||"<p>Aucun produit trouvé. Essayez un autre mot.</p>"}</div>`},
+nouveautes(){return `<h2>Nouveautés</h2><div class="grid" style="margin-top:10px">${S.products.slice(-8).reverse().map(card).join("")}</div>`},
+produit(id){const p=P(id);if(!p)return V.n404();const ph=p.photos&&p.photos.length?p.photos:[0,1,2];return `<div class="det"><div><div id="main">${img(p)}</div><div class="thumbs">${ph.map((x,i)=>`<div onclick="$('#main').innerHTML=this.dataset.h" data-h='${img(p,i).replace(/'/g,"&#39;")}'>${p.photos&&p.photos[i]?"📷":p.emoji}</div>`).join("")}</div></div>
+<div><h1>${p.name}</h1><p style="font-size:20px">${price(p)}</p><p>${p.desc}</p><p><label>Taille</label><select id="sz">${p.sizes.split("/").map(s=>`<option>${s.trim()}</option>`).join("")}</select><label>Couleur</label><select id="co">${p.colors.split("/").map(s=>`<option>${s.trim()}</option>`).join("")}</select><label>Quantité</label><input id="qt" type="number" min="1" value="1"></p>
+<p>Stock : ${p.stock>0?"Disponible ("+p.stock+")":"Épuisé"} · Réf. ${p.ref}</p>
+<button class="btn g big" style="width:100%" onclick="add(${p.id},1)">Acheter maintenant</button>
+<a class="btn w big" style="width:100%;text-align:center" target="_blank" onclick="this.href=waProd(${p.id})">Commander sur WhatsApp</a>
+<button class="btn" onclick="add(${p.id})">Ajouter au panier</button><button class="btn o" onclick="fav(${p.id})">${S.favs.includes(p.id)?"❤️ Retirer":"🤍 Ajouter aux favoris"}</button><button class="btn o" onclick="share(${p.id})">Partager</button>${sNet()}</div></div>`},
+favoris(){const l=S.products.filter(p=>S.favs.includes(p.id));return `<h2>Mes favoris</h2><div class="grid" style="margin-top:10px">${l.map(card).join("")||"<p>Touchez 🤍 sur un produit pour le retrouver ici.</p>"}</div>`},
+panier(){if(!S.cart.length)return `<h2>Panier</h2><p>Votre panier est vide.</p><a class="btn" href="#boutique">Voir la boutique</a>`;const s=sub();return `<h2>Panier</h2>${S.cart.map((c,i)=>{const p=P(c.id);return `<div class="row" style="border-bottom:1px solid var(--ln);padding:10px 0"><div style="width:56px">${img(p)}</div><div style="flex:1"><b>${p.name}</b><br><small>${c.sz} · ${c.co}</small><br>${f(now(p))}</div><input type="number" min="1" value="${c.q}" style="width:60px" onchange="S.cart[${i}].q=Math.max(1,+this.value);save();route()"><button class="chip" aria-label="Supprimer" onclick="S.cart.splice(${i},1);save();route()">🗑</button></div>`}).join("")}
+<p>Sous-total : <b>${f(s)}</b><br>Livraison : <b>${f(S.set.ship)}</b> (Ouagadougou) – ajustée selon la ville<br>Total : <b>${f(s+ +S.set.ship)}</b></p><a class="btn g big" href="#commande">PASSER LA COMMANDE</a>`},
+commande(){if(!S.cart.length)return V.panier();return `<h2>Finaliser la commande</h2><form onsubmit="return order(event)"><input name="nom" placeholder="Nom complet" required><input name="tel" placeholder="Téléphone" type="tel" required><input name="ville" placeholder="Ville" value="Ouagadougou" required><input name="quartier" placeholder="Quartier" required><textarea name="adr" placeholder="Adresse de livraison" required></textarea><p>Paiement à la livraison ou via WhatsApp. Orange Money et Moov Money arrivent bientôt.</p><button class="btn g big" style="width:100%">CONFIRMER LA COMMANDE</button></form>`},
+confirmation(id){const o=S.orders.find(o=>o.id==id);if(!o)return V.n404();const t=`Bonjour BELLA STYLE BF, je souhaite confirmer ma commande ${o.id}.\n\n`+o.items.map(i=>`${i.name} x${i.q} – ${f(i.p*i.q)}`).join("\n")+`\n\nTotal : ${f(o.total)}\n\nNom : ${o.nom}\nTéléphone : ${o.tel}\nVille : ${o.ville}\nQuartier : ${o.quartier}\nAdresse de livraison : ${o.adr}`;return `<h2>Merci ${o.nom} !</h2><p>Votre commande <b>#${o.id}</b> est enregistrée. Total : <b>${f(o.total)}</b>.</p><a class="btn w big" target="_blank" href="${wa(t)}">Envoyer sur WhatsApp</a><a class="btn o" href="#suivi-${o.id}">Suivre ma commande</a>`},
+suivi(id){const o=S.orders.find(o=>o.id==id);return `<h2>Suivi de commande</h2><form onsubmit="go('suivi-'+this.n.value.toUpperCase().replace('#',''));return false"><input name="n" placeholder="Numéro, ex. BS000125" value="${id||""}"><button class="btn">Suivre</button></form>${id?(o?`<p><b>#${o.id}</b> – ${o.date}</p><p style="font-size:20px">${ST[o.st]}</p><p>${o.items.map(i=>i.name+" x"+i.q).join("<br>")}</p><p>Total : ${f(o.total)}</p>`:"<p>Aucune commande trouvée avec ce numéro. Vérifiez-le et réessayez.</p>"):""}`},
+promotions(){const l=S.products.filter(p=>p.promo);return `<h2>🔥 PROMOTIONS</h2>${S.set.promoEnd?`<p>Se termine dans <span class="cd" id="cd"></span></p>`:""}<div class="grid" style="margin-top:10px">${l.map(card).join("")||"<p>Aucune promotion pour le moment.</p>"}</div>`},
+livraison(){return `<h2>LIVRAISON</h2><p>Nous livrons à Ouagadougou et dans les autres villes du Burkina Faso selon les zones disponibles.</p><p>Ouagadougou : <b>${f(S.set.ship)}</b><br>Autres villes : <b>${f(S.set.shipOther)}</b></p>`},
+apropos(){return `<h2>À PROPOS DE BELLA STYLE BF</h2><p>Bella Style BF est une boutique dédiée à toutes les femmes qui souhaitent exprimer leur personnalité à travers leur style.</p><p>Nous sélectionnons des vêtements, chaussures, sacs, parfums et accessoires tendance pour vous permettre de trouver facilement les pièces qui vous ressemblent.</p><p>Notre objectif est simple : vous offrir une expérience d’achat moderne, pratique et accessible, directement depuis votre téléphone.</p>`},
+contact(){const s=S.set;return `<h2>CONTACT</h2><p><b>BELLA STYLE BF</b><br>📍 Ouagadougou, Burkina Faso<br>📱 WhatsApp : ${s.wa||"[NUMÉRO À AJOUTER]"}<br>📞 Téléphone : ${s.phone||"[NUMÉRO À AJOUTER]"}<br>📧 Email : ${s.email||"[EMAIL À AJOUTER]"}</p><form onsubmit="return msg(event)"><input name="n" placeholder="Nom" required><input name="t" placeholder="Téléphone" required><input name="e" type="email" placeholder="Email"><textarea name="m" placeholder="Message" required></textarea><button class="btn">ENVOYER</button></form>${sNet()}<p><a href="#livraison">Livraison</a> · <a href="#apropos">À propos</a> · <a href="#suivi">Suivi de commande</a></p>`},
+compte(){return `<h2>Mon compte</h2><a class="btn" href="#suivi">Suivre ma commande</a><a class="btn o" href="#favoris">Mes favoris</a><a class="btn o" href="#admin">Espace administrateur</a>`},
+n404(){return `<h2>Page introuvable</h2><p>Cette page n’existe pas ou a été déplacée.</p><a class="btn" href="#home">Retour à l’accueil</a>`}};
+const ST={nouvelle:"🟡 Nouvelle",confirmee:"🔵 Confirmée",prep:"🟠 En préparation",livraison:"🚚 En livraison",livree:"🟢 Livrée",annulee:"🔴 Annulée"};
+function order(e){e.preventDefault();const d=Object.fromEntries(new FormData(e.target));const items=S.cart.map(c=>{const p=P(c.id);p.stock=Math.max(0,p.stock-c.q);return{id:p.id,name:p.name,q:c.q,p:now(p)}});const id="BS"+String(125+S.orders.length).padStart(6,"0");S.orders.unshift({id,...d,items,sub:sub(),total:sub()+shipFee(d.ville),st:"nouvelle",date:new Date().toLocaleDateString("fr-FR")});S.cart=[];save();go("confirmation-"+id);return false}
+function msg(e){e.preventDefault();const d=Object.fromEntries(new FormData(e.target));window.open(wa(`Message de ${d.n} (${d.t}) : ${d.m}`));e.target.reset();return false}
+// ADMIN
+function pwd(){if($("#pw").value==S.set.pwd){ADM=true;route()}else toast("Mot de passe incorrect")}
+function addProd(e){e.preventDefault();const d=Object.fromEntries(new FormData(e.target)),fl=e.target.ph.files[0];const fin=ph=>{const id=Math.max(0,...S.products.map(p=>p.id))+1;S.products.push({id,name:d.nom,cat:d.cat,price:+d.prix,promo:0,emoji:"🛍️",color:COL[id%6],stock:+d.stock,ref:"BS-"+String(id).padStart(3,"0"),desc:d.desc,sizes:"S / M / L / XL",colors:"Noir / Blanc",photos:ph?[ph]:[]});save();toast("Publié");TAB="Produits";route()};if(!fl)return fin(),false;const r=new FileReader();r.onload=()=>{const i=new Image();i.onload=()=>{const c=document.createElement("canvas"),k=Math.min(1,600/i.width);c.width=i.width*k;c.height=i.height*k;c.getContext("2d").drawImage(i,0,0,c.width,c.height);fin(c.toDataURL("image/jpeg",.7))};i.src=r.result};r.readAsDataURL(fl);return false}
+const up=(id,k,v)=>{P(id)[k]=+v;save()};
+function admin(){if(!ADM)return `<h2>Espace administrateur</h2><input id="pw" type="password" placeholder="Mot de passe"><button class="btn" onclick="pwd()">Se connecter</button>`;
+const tabs=["Tableau de bord","Produits","Catégories","Commandes","Clients","Stocks","Promotions","Paramètres"];let b="";const o=S.orders;
+if(TAB==tabs[0])b=`<div class="kpi"><div><b>${o.length}</b>Commandes</div><div><b>${f(o.filter(x=>x.st!="annulee").reduce((s,x)=>s+x.total,0))}</b>Ventes</div><div><b>${o.filter(x=>x.st=="nouvelle").length}</b>Nouvelles</div><div><b>${S.products.length}</b>Produits</div></div>`;
+if(TAB==tabs[1])b=`<details open><summary class="btn g big">+ AJOUTER UN PRODUIT</summary><form onsubmit="return addProd(event)"><label>Photo</label><input name="ph" type="file" accept="image/*"><input name="nom" placeholder="Nom" required><select name="cat">${S.cats.map(c=>`<option value="${c.id}">${c.name}</option>`).join("")}</select><input name="prix" type="number" placeholder="Prix (FCFA)" required><input name="stock" type="number" placeholder="Stock" required><textarea name="desc" placeholder="Description"></textarea><button class="btn g">PUBLIER</button></form></details><div class="tbl"><table>${S.products.map(p=>`<tr><td>${p.name}</td><td><input type="number" value="${p.price}" style="width:90px" onchange="up(${p.id},'price',this.value)"></td><td><button class="chip" onclick="if(confirm('Supprimer ?')){S.products=S.products.filter(x=>x.id!=${p.id});save();route()}">🗑</button></td></tr>`).join("")}</table></div>`;
+if(TAB==tabs[2])b=S.cats.map(c=>`<p>${c.icon} ${c.name} (${S.products.filter(p=>p.cat==c.id).length})</p>`).join("")+`<input id="nc" placeholder="Nouvelle catégorie"><button class="btn" onclick="if($('#nc').value){S.cats.push({id:'c'+Date.now(),name:$('#nc').value,icon:'✨'});save();route()}">Ajouter</button>`;
+if(TAB==tabs[3])b=o.map((x,i)=>`<p><b>#${x.id}</b> – ${x.nom}, ${x.tel}<br>${x.items.map(i=>i.name+" x"+i.q).join(", ")} – ${f(x.total)}<br><select onchange="S.orders[${i}].st=this.value;save()">${Object.entries(ST).map(([k,v])=>`<option value="${k}" ${x.st==k?"selected":""}>${v}</option>`).join("")}</select></p>`).join("")||"<p>Aucune commande pour le moment.</p>";
+if(TAB==tabs[4]){const m={};o.forEach(x=>m[x.tel]=x);b=Object.values(m).map(x=>`<p>${x.nom} · ${x.tel} · ${x.ville}</p>`).join("")||"<p>Aucun client pour le moment.</p>"}
+if(TAB==tabs[5])b=`<table>${S.products.map(p=>`<tr><td>${p.name}</td><td><input type="number" value="${p.stock}" style="width:80px" onchange="up(${p.id},'stock',this.value)"></td></tr>`).join("")}</table>`;
+if(TAB==tabs[6])b=`<label>Fin des promotions (compte à rebours, facultatif)</label><input type="datetime-local" value="${S.set.promoEnd}" onchange="S.set.promoEnd=this.value;save()"><table>${S.products.map(p=>`<tr><td>${p.name}<br><small>${f(p.price)}</small></td><td><input type="number" placeholder="Prix promo" value="${p.promo||""}" style="width:100px" onchange="up(${p.id},'promo',this.value||0)"></td></tr>`).join("")}</table>`;
+if(TAB==tabs[7])b=[["wa","Numéro WhatsApp (ex. 22670000000)"],["phone","Téléphone"],["email","Email"],["ship","Livraison Ouagadougou (FCFA)"],["shipOther","Livraison autres villes (FCFA)"],["pwd","Mot de passe administrateur"]].map(([k,l])=>`<label>${l}</label><input value="${S.set[k]}" onchange="S.set['${k}']=this.value;save();upd()">`).join("")+`<div class="note">Les données sont stockées dans ce navigateur. Pour recevoir de vraies commandes depuis plusieurs appareils, il faut brancher une base de données en ligne.</div>`;
+return `<h2>Administration</h2><div class="row" style="margin:10px 0">${tabs.map(t=>`<button class="chip ${t==TAB?"on":""}" onclick="TAB='${t}';route()">${t}</button>`).join("")}<button class="chip" onclick="ADM=false;route()">Quitter</button></div>${b}`}
+function upd(){$("#wafl").href=wa("Bonjour BELLA STYLE BF, j’ai une question.")}
+let tm;function route(){const h=location.hash.slice(1)||"home",[k,...r]=h.split("-"),a=r.join("-");let v;
+if(k=="admin")v=admin();else if(k=="produit")v=V.produit(a);else if(k=="confirmation")v=V.confirmation(a);else if(k=="suivi")v=V.suivi(a);else v=(V[k]&&!["n404"].includes(k))?V[k]():V.n404();
+$("#app").innerHTML=v;const nav=[["home","🏠","Accueil"],["boutique","🛍️","Boutique"],["favoris","❤️","Favoris"],["panier","🛒","Panier"],["compte","👤","Compte"]];
+$("#nav").innerHTML=nav.map(n=>`<a href="#${n[0]}" class="${k==n[0]?"on":""}"><span>${n[1]}</span>${n[2]}${n[0]=="panier"&&S.cart.length?`<i class="bd">${S.cart.reduce((s,c)=>s+c.q,0)}</i>`:""}${n[0]=="favoris"&&S.favs.length?`<i class="bd">${S.favs.length}</i>`:""}</a>`).join("");
+clearInterval(tm);const cd=$("#cd");if(cd){const t=()=>{const d=new Date(S.set.promoEnd)-new Date();cd.textContent=d>0?`${Math.floor(d/864e5)}j ${Math.floor(d%864e5/36e5)}h ${Math.floor(d%36e5/6e4)}min ${Math.floor(d%6e4/1e3)}s`:"terminée"};t();tm=setInterval(t,1000)}
+document.title=k=="produit"&&P(a)?P(a).name+" – BELLA STYLE BF":"BELLA STYLE BF – Boutique mode femme Ouagadougou, Burkina Faso";if(k!="admin")scrollTo(0,0)}
+$("#q").addEventListener("input",e=>{Q=e.target.value;FILT="all";if(location.hash!="#boutique")go("boutique");else route()});
+addEventListener("hashchange",route);upd();route();
+</script></body></html>
